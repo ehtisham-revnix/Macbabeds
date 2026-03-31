@@ -1,0 +1,613 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "2e8c7c14-a0ad-4930-a1d8-3def05310426": {
+          "type": "breadcrumb",
+          "settings": {
+            "breadcrumb_layout": "full",
+            "breadcrumb_alignment": "left",
+            "breadcrumb_bg": "rgba(0,0,0,0)",
+            "breadcrumb_gradient": "",
+            "breadcrumb_bg_mb": "#f6f6f6",
+            "breadcrumb_gradient_mb": "",
+            "breadcrumb_mg_top_desktop": 10,
+            "breadcrumb_mg_top_mobile": 0,
+            "breadcrumb_mg_bottom_desktop": 20,
+            "breadcrumb_mg_bottom_mobile": 10
+          }
+        },
+        "custom_liquid_RjqFXw": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"product-trial-label\">\n  <span>30-Night Risk-Free Trial<\/span>\n<\/div>\n\n<style>\n\/* 💻 Desktop *\/\n@media (min-width: 768px) {\n  .product-trial-label {\n    background-color: #f8f8f8;\n    color: #111;\n    position: absolute;\n    margin-left: -21em;\n    margin-top: 0em;\n    text-align: center;\n    padding: 5px 10px;\n    font-weight: 600;\n    font-size: 10px;\n    border-radius: 8px;\n    border: 1px solid #ddd;\n  }\n}\n\n\/* 📱 Mobile *\/\n@media (max-width: 767px) {\n  .product-trial-label {\n    background-color: #f8f8f8;\n    color: #111;\n    position: absolute;\n     margin-left: 0em;\n    margin-top: -45em;\n    text-align: center;\n    padding: 5px 8px;\n    font-weight: 600;\n    font-size: 10px;\n    border-radius: 8px;\n    border: 1px solid #ddd;\n  }\n}\n\/* 💻 Tablet (768px–1024px) *\/\n@media (min-width: 768px) and (max-width: 1024px) {\n  .product-trial-label {\n    background-color: #f8f8f8;\n    color: #111;\n    position: absolute;\n    margin-left: -21em;\n    margin-top: 2em;\n    text-align: center;\n    padding: 5px 8px;\n    font-weight: 600;\n    font-size: 10px;\n    border-radius: 8px;\n    border: 1px solid #ddd;\n  }\n}\n<\/style>"
+          }
+        },
+        "b0ea69b7-8a54-4a3c-9abd-0fcceeabaaa0": {
+          "type": "title",
+          "settings": {
+            "fontsize_text": 20,
+            "fontsize_text_mb": 18,
+            "color_title": "#ffffff",
+            "spacing_top": 0,
+            "spacing_bottom": 10
+          }
+        },
+        "judge_me_reviews_preview_badge_wtWfaV": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "4f95b592-8369-4ab0-b30d-24e463fb6890": {
+          "type": "price",
+          "settings": {
+            "fontsize_text": 18,
+            "spacing_top": 0,
+            "spacing_bottom": 17
+          }
+        },
+        "klarna_on_site_messaging_app_block_pkgYiX": {
+          "type": "shopify:\/\/apps\/klarna-on-site-messaging\/blocks\/app-block\/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "settings": {
+            "data_key": "credit-promotion-badge",
+            "theme": "dark",
+            "topPadding": "0",
+            "bottomPadding": "0",
+            "messagePrefix": ""
+          }
+        },
+        "0e4ea696-4820-4c98-aaa6-806d41782a3d": {
+          "type": "meta",
+          "settings": {
+            "show_sold_in": true,
+            "sold_in_number": "3,5,6,7,8,10,12,15",
+            "sold_in_hours": "10,15,16,17,18,20,25,35",
+            "color_text_sold_in": "#e95144",
+            "spacing_top": 0,
+            "spacing_bottom": 14
+          }
+        },
+        "4036f89b-c2c5-49a4-9d6b-2fd29ce7c46c": {
+          "type": "short_description",
+          "disabled": true,
+          "settings": {
+            "show_short_description": true,
+            "word_number": "17",
+            "fontsize_text": 12,
+            "color_text": "#3c3c3c",
+            "spacing_top": 0,
+            "spacing_bottom": 12
+          }
+        },
+        "4e59f24a-8859-4579-a80a-d70e6f1bf66b": {
+          "type": "info",
+          "disabled": true,
+          "settings": {
+            "show_vendor": true,
+            "show_sku": true,
+            "show_barcode": false,
+            "show_availability": true,
+            "show_product_type": true,
+            "stock_level_display": "none",
+            "enable_border_top": false,
+            "enable_border_bottom": false,
+            "color_border": "#e6e6e6",
+            "spacing_top": 0,
+            "spacing_bottom": 18
+          }
+        },
+        "5d8b9ff9-6a1c-4850-a6c2-e6cdbb8b7f7c": {
+          "type": "hot_stock",
+          "disabled": true,
+          "settings": {
+            "hot_stock_style": "2",
+            "spacing_top": 0,
+            "spacing_bottom": 8
+          }
+        },
+        "bd3a641e-98d0-4da1-ab57-d5e4b0391995": {
+          "type": "countdown",
+          "disabled": true,
+          "settings": {
+            "spacing_top": 0,
+            "spacing_bottom": 20
+          }
+        },
+        "d98e243b-3682-495a-965a-1c7f7d460880": {
+          "type": "variant_picker",
+          "disabled": true,
+          "settings": {
+            "picker_type": "button",
+            "show_variant_image_group": false,
+            "enable_border_top": false,
+            "enable_border_bottom": false,
+            "color_border": "#e6e6e6",
+            "spacing_top": 0,
+            "spacing_bottom": 0
+          }
+        },
+        "d97e417a-941b-4a5d-bef3-a651adb918d8": {
+          "type": "variant_description",
+          "disabled": true,
+          "settings": {
+            "spacing_top": 0,
+            "spacing_bottom": 12
+          }
+        },
+        "faa2b3e6-c0a1-4269-baa6-d2605efe4c05": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {
+            "qty_style": "1",
+            "qty_layout": "1",
+            "spacing_top": 0,
+            "spacing_bottom": 15
+          }
+        },
+        "04ea8843-f461-4f1d-8ea4-43f62fdfb21e": {
+          "type": "perks",
+          "settings": {
+            "show_size_chart": true,
+            "size_chart_type": "custom_image",
+            "size_chart_page": "",
+            "size_chart_image_type": "jpg",
+            "show_compare_color": true,
+            "show_compare_color_drop_drap": true,
+            "compare_layout": "1",
+            "spacing_top": 0,
+            "spacing_bottom": 22
+          }
+        },
+        "f1b31d90-1e43-4948-9fe3-97ba43f6fb34": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false,
+            "atc_animation": "horizontal-shaking",
+            "atc_color": "#ffffff",
+            "atc_border_color": "#232323",
+            "atc_bg_color": "#232323",
+            "atc_bg_color_gradient": "",
+            "atc_color_hover": "#232323",
+            "atc_border_color_hover": "#232323",
+            "atc_bg_color_hover": "#ffffff",
+            "atc_bg_color_gradient_hover": "",
+            "bin_color": "#232323",
+            "bin_border_color": "#acacac",
+            "bin_bg_color": "#ffffff",
+            "bin_bg_color_gradient": "",
+            "bin_color_hover": "#ffffff",
+            "bin_border_color_hover": "#232323",
+            "bin_bg_color_hover": "#232323",
+            "bin_bg_color_hover_gradient": "",
+            "spacing_top": 0,
+            "spacing_bottom": 15
+          }
+        },
+        "683f2b15-db3b-4f63-8d0f-e688cc678581": {
+          "type": "customer_viewing",
+          "settings": {
+            "customer_viewing_number": "18, 20",
+            "customer_viewing_time": 10,
+            "spacing_top": 0,
+            "spacing_bottom": 22
+          }
+        },
+        "19de9abb-17c8-4d67-941d-b32706ed06fd": {
+          "type": "pickup_availability",
+          "settings": {
+            "show_pickup_availability": true,
+            "spacing_top": 0,
+            "spacing_bottom": 27
+          }
+        },
+        "10093fcf-2053-47e9-bedb-841bb0d046fa": {
+          "type": "trust_image",
+          "settings": {
+            "show_trust_image": true,
+            "spacing_top": 0,
+            "spacing_bottom": 0
+          }
+        },
+        "bd066b80-c8e3-4f3e-8280-b27fbf6e9423": {
+          "type": "description",
+          "settings": {
+            "open_tab_mobile": true,
+            "title": "Description",
+            "enable_btn_show_more": false,
+            "maximum_des_to_show": 300
+          }
+        },
+        "3d9ea84d-5527-4bce-abe6-5debef3ec955": {
+          "type": "custom",
+          "settings": {
+            "open_tab_mobile": false,
+            "title": "Delivery & Returns",
+            "type": "all",
+            "content": "We use our own courier vans to deliver our goods. Normal delivery time is 3-5 working days. Presently, we exclusively ship within the United Kingdom. We extend the privilege of free shipping for all our items.\n\nWe have a 30-day return policy, which means you have 30 days after receiving your item to request a return. To be eligible for a return, your item must be in the same condition that you received it, unworn or unused, with tags, and in its original packaging. You’ll also need the receipt or proof of purchase.\n\nTo start a return, you can contact us at hello@macbabeds.co.uk\n. If your return is accepted, we'll send instructions on how and where to send your package. Items sent back to us without first requesting a return will not be accepted.",
+            "product_custom_source": "dynamic",
+            "product_tab_key_metafield": "",
+            "enable_btn_show_more": false,
+            "maximum_des_to_show": 300
+          }
+        },
+        "b9d6eb19-10f4-41f8-bfdc-ea10e8b3182a": {
+          "type": "custom",
+          "settings": {
+            "open_tab_mobile": false,
+            "title": "Warranty",
+            "type": "all",
+            "content": "Our Warranty Commitment – Macbabeds\nAt Macbabeds, we stand behind the craftsmanship and quality of our beds. We are proud to offer a comprehensive 3-year warranty to our customers, ensuring peace of mind and satisfaction with every purchase.\n\nWhat’s Covered:\nOur 3-year warranty covers any defects in materials and workmanship for all our beds from the date of delivery. This includes issues related to the structure, mattress support, and the integrity of materials used.",
+            "product_custom_source": "dynamic",
+            "product_tab_key_metafield": "",
+            "enable_btn_show_more": false,
+            "maximum_des_to_show": 300
+          }
+        },
+        "19ab1d9f-74b2-4c76-bf2e-1bc749e5c2a3": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "show_share": true,
+            "share_layout": "2",
+            "spacing_top": 0,
+            "spacing_bottom": 0
+          }
+        },
+        "a86220cf-8641-4e06-87d3-b5ffa195501b": {
+          "type": "custom_information",
+          "settings": {
+            "icon": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 576 512\"><!--!Font Awesome Free v5.15.4 by @fontawesome - https:\/\/fontawesome.com License - https:\/\/fontawesome.com\/license\/free Copyright 2025 Fonticons, Inc.--><path d=\"M528.1 171.5L382 150.2 316.7 17.8c-11.7-23.6-45.6-23.9-57.4 0L194 150.2 47.9 171.5c-26.2 3.8-36.7 36.1-17.7 54.6l105.7 103-25 145.5c-4.5 26.3 23.2 46 46.4 33.7L288 439.6l130.7 68.7c23.2 12.2 50.9-7.4 46.4-33.7l-25-145.5 105.7-103c19-18.5 8.5-50.8-17.7-54.6zM388.6 312.3l23.7 138.4L288 385.4l-124.3 65.3 23.7-138.4-100.6-98 139-20.2 62.2-126 62.2 126 139 20.2-100.6 98z\"\/><\/svg>",
+            "color_icon": "#000000",
+            "text": "30 Night Risk Free Trial",
+            "color_title": "#000000",
+            "text_description": "Full refund + Free Returns if you don't like it",
+            "color_des": "#000000",
+            "fontsize_text": 12,
+            "content_popup": "",
+            "spacing_top": 0,
+            "spacing_bottom": 12
+          }
+        },
+        "058d88b7-6cce-4aae-a5c4-b8193bbdfa7f": {
+          "type": "custom_information",
+          "settings": {
+            "icon": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 640 512\"><!--!Font Awesome Free v5.15.4 by @fontawesome - https:\/\/fontawesome.com License - https:\/\/fontawesome.com\/license\/free Copyright 2025 Fonticons, Inc.--><path d=\"M176 256c44.11 0 80-35.89 80-80s-35.89-80-80-80-80 35.89-80 80 35.89 80 80 80zm352-128H304c-8.84 0-16 7.16-16 16v144H64V80c0-8.84-7.16-16-16-16H16C7.16 64 0 71.16 0 80v352c0 8.84 7.16 16 16 16h32c8.84 0 16-7.16 16-16v-48h512v48c0 8.84 7.16 16 16 16h32c8.84 0 16-7.16 16-16V240c0-61.86-50.14-112-112-112z\"\/><\/svg>",
+            "color_icon": "#000000",
+            "text": "Hustle Free Assemble",
+            "color_title": "#000000",
+            "text_description": "Assemble in 30 Minutes Only",
+            "color_des": "#000000",
+            "fontsize_text": 12,
+            "content_popup": "Room of Choice Assembly and Installation",
+            "spacing_top": 0,
+            "spacing_bottom": 14
+          }
+        },
+        "custom_information_cA9wHV": {
+          "type": "custom_information",
+          "settings": {
+            "icon": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 512 512\"><!--!Font Awesome Free v5.15.4 by @fontawesome - https:\/\/fontawesome.com License - https:\/\/fontawesome.com\/license\/free Copyright 2025 Fonticons, Inc.--><path d=\"M223.75 130.75L154.62 15.54A31.997 31.997 0 0 0 127.18 0H16.03C3.08 0-4.5 14.57 2.92 25.18l111.27 158.96c29.72-27.77 67.52-46.83 109.56-53.39zM495.97 0H384.82c-11.24 0-21.66 5.9-27.44 15.54l-69.13 115.21c42.04 6.56 79.84 25.62 109.56 53.38L509.08 25.18C516.5 14.57 508.92 0 495.97 0zM256 160c-97.2 0-176 78.8-176 176s78.8 176 176 176 176-78.8 176-176-78.8-176-176-176zm92.52 157.26l-37.93 36.96 8.97 52.22c1.6 9.36-8.26 16.51-16.65 12.09L256 393.88l-46.9 24.65c-8.4 4.45-18.25-2.74-16.65-12.09l8.97-52.22-37.93-36.96c-6.82-6.64-3.05-18.23 6.35-19.59l52.43-7.64 23.43-47.52c2.11-4.28 6.19-6.39 10.28-6.39 4.11 0 8.22 2.14 10.33 6.39l23.43 47.52 52.43 7.64c9.4 1.36 13.17 12.95 6.35 19.59z\"\/><\/svg>",
+            "color_icon": "#000000",
+            "text": "3 Year Warranty",
+            "color_title": "#000000",
+            "text_description": "Full Cover Against Any Manufacturer Defects",
+            "color_des": "#000000",
+            "fontsize_text": 12,
+            "content_popup": "Room of Choice Assembly and Installation",
+            "spacing_top": 0,
+            "spacing_bottom": 14
+          }
+        },
+        "9630b233-8164-4dad-ab64-8830bedf328a": {
+          "type": "complementary_products",
+          "settings": {
+            "complementary_product_title": "Pairs well with",
+            "complementary_product_layout": "2",
+            "complementary_product_limit_1": 2,
+            "complementary_product_limit_2": 3,
+            "complementary_product_arrows": false,
+            "complementary_product_dots": true,
+            "complementary_product_object": "cover",
+            "complementary_product_button_atc": false,
+            "spacing_top": 30,
+            "spacing_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "2e8c7c14-a0ad-4930-a1d8-3def05310426",
+        "custom_liquid_RjqFXw",
+        "b0ea69b7-8a54-4a3c-9abd-0fcceeabaaa0",
+        "judge_me_reviews_preview_badge_wtWfaV",
+        "4f95b592-8369-4ab0-b30d-24e463fb6890",
+        "klarna_on_site_messaging_app_block_pkgYiX",
+        "0e4ea696-4820-4c98-aaa6-806d41782a3d",
+        "4036f89b-c2c5-49a4-9d6b-2fd29ce7c46c",
+        "4e59f24a-8859-4579-a80a-d70e6f1bf66b",
+        "5d8b9ff9-6a1c-4850-a6c2-e6cdbb8b7f7c",
+        "bd3a641e-98d0-4da1-ab57-d5e4b0391995",
+        "d98e243b-3682-495a-965a-1c7f7d460880",
+        "d97e417a-941b-4a5d-bef3-a651adb918d8",
+        "faa2b3e6-c0a1-4269-baa6-d2605efe4c05",
+        "04ea8843-f461-4f1d-8ea4-43f62fdfb21e",
+        "f1b31d90-1e43-4948-9fe3-97ba43f6fb34",
+        "683f2b15-db3b-4f63-8d0f-e688cc678581",
+        "19de9abb-17c8-4d67-941d-b32706ed06fd",
+        "10093fcf-2053-47e9-bedb-841bb0d046fa",
+        "bd066b80-c8e3-4f3e-8280-b27fbf6e9423",
+        "3d9ea84d-5527-4bce-abe6-5debef3ec955",
+        "b9d6eb19-10f4-41f8-bfdc-ea10e8b3182a",
+        "19ab1d9f-74b2-4c76-bf2e-1bc749e5c2a3",
+        "a86220cf-8641-4e06-87d3-b5ffa195501b",
+        "058d88b7-6cce-4aae-a5c4-b8193bbdfa7f",
+        "custom_information_cA9wHV",
+        "9630b233-8164-4dad-ab64-8830bedf328a"
+      ],
+      "custom_css": [
+        "h1.productView-title {color: black !important;}",
+        ".price-item--sale {color: #ff0000;}"
+      ],
+      "settings": {
+        "container": "default",
+        "padding_full_width": 0,
+        "show_sticky_info": true,
+        "media_fit": "cover",
+        "product_image_ratio": "square",
+        "portrait_aspect_ratio": 148,
+        "video_layout": "thumbnail",
+        "zoomed_image": true,
+        "product_image_popup": "none",
+        "main_image_show_custom_cursor": true,
+        "icon_color": "#ffffff",
+        "main_image_position": "left",
+        "main_image_layout": "1",
+        "main_image_arrows_desktop": false,
+        "main_image_arrows_mobile": true,
+        "main_image_counter_mobile": true,
+        "main_image_enable_parallax_mb": false,
+        "main_image_show_zoom_icon_mb": true,
+        "show_thumbnail_mobile": true,
+        "thumnail_layout": "3",
+        "thumbnail_to_show": 4,
+        "enable_sticky": false,
+        "sidebar_layout": "layout_1",
+        "sidebar_collapse": "collapse",
+        "sidebar_collapse_default": "expand",
+        "sidebar_position": "left",
+        "sidebar_heading_font": "font_1",
+        "sidebar_heading_font_size": 14,
+        "sidebar_heading_font_weight": "700",
+        "sidebar_heading_text_transform": "uppercase",
+        "show_badge": true,
+        "show_subtotal": true,
+        "subtotal_style": "1",
+        "show_sticky_add_to_cart": false,
+        "sticky_atc_layout": "1",
+        "enable_sticky_add_to_cart_always_mobile": false,
+        "show_sticky_vendor": false,
+        "show_quick_order_list": false,
+        "show_image": false,
+        "show_sku": false,
+        "show_tab": true,
+        "tab_layout": "horizontal",
+        "tab_layout_mobile": "vertical_sidebar",
+        "icon_style_layout": "style_2",
+        "title_font_size": 18,
+        "title_font_size_mb": 16,
+        "font_weight_title": "600",
+        "title_text_transform": "none",
+        "title_padding_top_bottom": 15,
+        "tab_border_color": "#ffffff",
+        "tab_border_color_rgb": "",
+        "show_product_bundle": true,
+        "background_color": "#f8f8f8",
+        "block_title": "Frequenly Bought Together",
+        "block_title_align": "left",
+        "product_style": "2",
+        "block_image_ratio": "adapt",
+        "bundle_discount": true,
+        "bundle_discount_text": "Get a [discount]% discount buying these products together",
+        "bundle_discount_text_color": "#ffffff",
+        "total_btn_color": "#ffffff",
+        "total_btn_border": "#ffffff",
+        "total_btn_bg": "#232323",
+        "total_btn_bg_gradient": "",
+        "total_btn_color_hover": "#ffffff",
+        "total_btn_border_hover": "#232323",
+        "total_btn_bg_hover": "#ffffff",
+        "total_btn_bg_gradient_hover": "",
+        "block_dots": false,
+        "block_arrows": true,
+        "padding_top": 30,
+        "padding_top_tablet": 30,
+        "padding_top_mobile": 30,
+        "padding_bottom": 70,
+        "padding_bottom_tablet": 40,
+        "padding_bottom_mobile": 30,
+        "mg_top_desktop": 0,
+        "mg_top_tablet": 0,
+        "mg_top_mobile": 0,
+        "mg_bottom_desktop": 0,
+        "mg_bottom_tablet": 0,
+        "mg_bottom_mobile": 0
+      }
+    },
+    "1765274211aecb200a": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_RCnWhf": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_RCnWhf"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    },
+    "17565799193f9311c3": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_phA8Cc": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        },
+        "judge_me_reviews_featured_carousel_kgpmRx": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/featured_carousel\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {
+            "maxwidth": 1080
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_phA8Cc",
+        "judge_me_reviews_featured_carousel_kgpmRx"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": false
+      }
+    },
+    "custom_liquid_WgjFdP": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<section id=\"section-why-macba-beds\" class=\"why-macba-beds\">\n  <div class=\"container\">\n    <h2 class=\"main-heading\">Why Choose Macba Beds?<\/h2>\n\n    <!-- Row 1 -->\n    <div class=\"feature-row\">\n      <div class=\"feature-image\">\n        <img src=\"https:\/\/macbabeds.com\/cdn\/shop\/files\/dx_1000x.jpg\" alt=\"3-Year Warranty & 30-Night Trial\" loading=\"lazy\">\n      <\/div>\n      <div class=\"feature-text\">\n        <h3>3-Year Warranty & 30-Night Trial<\/h3>\n        <p>At Macba Beds, your satisfaction comes first. Every purchase includes a 3-year warranty and a 30-night trial. If you’re not happy within 30 days, we’ll collect the bed at no cost and give you a full refund.<\/p>\n      <\/div>\n    <\/div>\n\n    <!-- Row 2 -->\n    <div class=\"feature-row reverse\">\n      <div class=\"feature-image\">\n        <img src=\"https:\/\/macbabeds.com\/cdn\/shop\/files\/madison-ottoman-storage-bed-stone-grey-181630_1000x.jpg\" alt=\"Complete Buyer Protection\" loading=\"lazy\">\n      <\/div>\n      <div class=\"feature-text\">\n        <h3>Complete Buyer Protection<\/h3>\n        <p>Shop with confidence at Macba Beds. Choose from PayPal, installments, or cash on delivery. Safe and convenient shopping, every time.<\/p>\n      <\/div>\n    <\/div>\n\n    <!-- Row 3 -->\n    <div class=\"feature-row\">\n      <div class=\"feature-image\">\n        <img src=\"https:\/\/macbabeds.com\/cdn\/shop\/files\/ascot-ottoman-storage-bed-natural-710446_1000x.jpg\" alt=\"Quick & Easy Assembly\" loading=\"lazy\">\n      <\/div>\n      <div class=\"feature-text\">\n        <h3>Quick & Easy Assembly<\/h3>\n        <p>Enjoy your new Macba Bed in no time. Each bed is designed for quick assembly — usually under 30 minutes — with little to no DIY skills required. Headboards may arrive split for easier delivery.<\/p>\n      <\/div>\n    <\/div>\n  <\/div>\n<\/section>\n\n<style>\n#section-why-macba-beds { padding: 60px 20px; background: #fff; }\n#section-why-macba-beds .container { max-width: 1200px; margin: auto; }\n#section-why-macba-beds .main-heading { text-align: center; font-size: 2rem; margin-bottom: 50px; font-weight: 700; }\n#section-why-macba-beds .feature-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 50px; flex-wrap: wrap; }\n#section-why-macba-beds .feature-row.reverse { flex-direction: row-reverse; }\n#section-why-macba-beds .feature-image { flex: 1; min-width: 280px; text-align: center; }\n#section-why-macba-beds .feature-image img { max-width: 100%; height: auto; border-radius: 12px; }\n#section-why-macba-beds .feature-text { flex: 1; min-width: 280px; padding: 20px; }\n#section-why-macba-beds .feature-text h3 { font-size: 2rem; margin-bottom: 10px; font-weight: 600; }\n#section-why-macba-beds .feature-text p { font-size: 1.5rem; line-height: 1.6; color: #333; }\n@media (max-width: 768px) {\n  #section-why-macba-beds .feature-row { flex-direction: column !important; text-align: center; }\n  #section-why-macba-beds .feature-text { padding: 10px 0; }\n}\n<\/style>"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "custom_css": [
+        ".price-item--sale {color: #ff0000;}"
+      ],
+      "settings": {
+        "display_product_block": true,
+        "product_block_container": "container",
+        "padding_full_width": 0,
+        "enable_border_top": true,
+        "enable_border_bottom": false,
+        "color_border_bottom": "#e8e8e8",
+        "border_style": "container",
+        "mg_top_desktop": 40,
+        "mg_top_tablet": 35,
+        "mg_top_mobile": 35,
+        "mg_bottom_desktop": 40,
+        "mg_bottom_tablet": 0,
+        "mg_bottom_mobile": 0,
+        "product_block_layout": "grid",
+        "product_bg": "#d4af37",
+        "style_block_header": "style1",
+        "product_block_title": "Related Products",
+        "enable_border_title": false,
+        "mg_top_title": 27,
+        "mg_bottom_title": 3,
+        "fontsize_title": 18,
+        "fontsize_title_mb": 18,
+        "color_title": "#ffffff",
+        "border_color_title": "#ffffff",
+        "product_block_title_align": "center",
+        "product_block_limit": 4,
+        "grid_gap": 30,
+        "product_block_per_row": "4",
+        "product_block_swipe_on_mobile": true,
+        "product_block_dots": false,
+        "product_block_dots_mb": true,
+        "product_block_arrows": true,
+        "product_block_arrows_mb": false,
+        "product_block_show": "4",
+        "product_block_per_view": "4",
+        "show_half": true,
+        "scroll_height": 4,
+        "scroll_track_bg": "#f1f1f1",
+        "scroll_thumb_color": "#000000",
+        "scroll_thumb_hover_color": "#444444",
+        "enable_layout_special": true,
+        "bg_card": "#ffffff",
+        "padding_card": 15,
+        "border_radius_card": 5,
+        "border_layout_card": "full",
+        "border_width_card": 5,
+        "border_color_card": "#f0f1f4"
+      }
+    },
+    "product-recently-viewed": {
+      "type": "product-recently-viewed",
+      "disabled": true,
+      "settings": {
+        "display_product_recently_viewed": true,
+        "product_recently_viewed_container": "container",
+        "padding_full_width": 0,
+        "enable_border_top": true,
+        "enable_border_bottom": false,
+        "color_border_bottom": "#e8e8e8",
+        "border_style": "container",
+        "mg_top_desktop": 0,
+        "mg_top_tablet": 50,
+        "mg_top_mobile": 30,
+        "mg_bottom_desktop": 0,
+        "mg_bottom_tablet": 0,
+        "mg_bottom_mobile": 0,
+        "product_recently_viewed_layout": "slider",
+        "product_bg": "#8a9a8a",
+        "product_bg_gradient": "",
+        "style_block_header": "style1",
+        "product_recently_viewed_title": "Recently Viewed Products",
+        "enable_border_title": false,
+        "mg_top_title": 27,
+        "mg_bottom_title": 3,
+        "fontsize_title": 18,
+        "fontsize_title_mb": 18,
+        "border_color_title": "#ffffff",
+        "color_title": "#ffffff",
+        "product_recently_viewed_title_align": "center",
+        "product_recently_viewed_limit": 10,
+        "product_recently_viewed_image_ratio": "adapt",
+        "grid_gap": 30,
+        "product_recently_viewed_per_row": "4",
+        "product_recently_viewed_swipe_on_mobile": true,
+        "product_recently_viewed_dots": false,
+        "product_recently_viewed_dots_mb": true,
+        "product_recently_viewed_arrows": true,
+        "product_recently_viewed_arrows_mb": false,
+        "product_recently_viewed_show": "4",
+        "product_block_per_view": "4",
+        "show_half": true,
+        "scroll_height": 4,
+        "scroll_track_bg": "#f1f1f1",
+        "scroll_thumb_color": "#000000",
+        "scroll_thumb_hover_color": "#444444",
+        "enable_layout_special": true,
+        "bg_card": "#1f2a44",
+        "padding_card": 15,
+        "border_radius_card": 5,
+        "border_layout_card": "full",
+        "border_width_card": 5,
+        "border_color_card": "#f0f1f4"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1765274211aecb200a",
+    "17565799193f9311c3",
+    "custom_liquid_WgjFdP",
+    "product-recommendations",
+    "product-recently-viewed"
+  ]
+}
